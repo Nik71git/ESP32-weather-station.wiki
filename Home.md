@@ -1,2 +1,64 @@
 # Welcome to my ESP32 weather station wiki!
-soon I will provide the wiring to the ESP32 but if you look at the code is quite intuitive to start the project
+
+**soon I will provide the wiring to the ESP32 but if you look at the code is quite intuitive to start the project**
+
+## **LIST OF ITEMS:**
+
+**SENSORS**
+
+1. wind speed sensor: 
+
+![anemometer](https://user-images.githubusercontent.com/61212989/205518234-8c06232e-ad31-40c9-84ec-7acd84d24777.jpg)
+
+2. wind direction sensor:
+
+![wind_direction](https://user-images.githubusercontent.com/61212989/205518347-7f9c7015-b36d-4186-91ff-9246a2af4412.jpg)
+
+3. capacitive rain sensor:
+
+![kemo_rain_detector](https://user-images.githubusercontent.com/61212989/205518586-8bc7dead-d401-4ff2-a1a7-257b24a291ab.jpg)
+
+4. rain gauge sensor:
+
+![rain_gauge](https://user-images.githubusercontent.com/61212989/205518946-891b7028-6393-49f3-a3b3-fa0978556f5c.jpg)
+
+5. Temperature & pressure sensor:
+
+![ms5611_temp_pressure](https://user-images.githubusercontent.com/61212989/205518993-0f802196-b9af-4bfe-8573-36303435599e.jpg)
+
+6. Temperature & humidity sensor:
+
+![dht_22](https://user-images.githubusercontent.com/61212989/205519342-bf9a58eb-6013-4623-bcef-9b04b61ac380.jpg)
+
+**CORE** 
+
+1. A small display:
+
+![display_ssd_1306](https://user-images.githubusercontent.com/61212989/205519379-a26a22ca-ea8e-4ca8-ab1d-22784312d7dc.jpg)
+
+2. Obviously the ESP32:
+
+![esp32](https://user-images.githubusercontent.com/61212989/205519451-60072542-af30-49ce-a35b-92c2aeea9792.jpg)
+
+**MOUNTING HARDWARE**
+
+1. mounting for sensors:
+
+![mounting_arm](https://user-images.githubusercontent.com/61212989/205519506-0ddec41d-dbd0-4087-a291-4b231555c913.jpg)
+
+![mounting_arm_2](https://user-images.githubusercontent.com/61212989/205519527-10b9e323-d966-4120-9de7-a971daba11c5.jpg)
+
+2. protection for DHT22 (mandatory for correct value readings):
+ 
+![protezione sensore temperatura](https://user-images.githubusercontent.com/61212989/205519562-4f215cf9-05e0-4b4d-b2e4-c9f05c553b63.jpg)
+
+3. assembly case:
+
+![case](https://user-images.githubusercontent.com/61212989/205519573-416ea0f8-37fc-4601-9639-ded0453460c2.jpg)
+
+**_soon the wiring schema_**
+
+
+
+
+
