@@ -14,15 +14,18 @@ _This is a common spare for MISOL weather station and it is a simple reed which 
 
 2. wind direction sensor:
 
-![wind_direction](https://user-images.githubusercontent.com/61212989/205518347-7f9c7015-b36d-4186-91ff-9246a2af4412.jpg)
+_This is a common spare for MISOL weather station and it is based on resistance value related to specific position (see [datasheet_1](https://github.com/Nik71git/ESP32-weather-station/files/10190321/sensor.datasheet.pdf) and [datasheet_2](https://github.com/Nik71git/ESP32-weather-station/files/10190323/sensor.datasheet.2.pdf) for detail)_
 
-3. capacitive rain sensor:
+> ![wind_direction](https://user-images.githubusercontent.com/61212989/205518347-7f9c7015-b36d-4186-91ff-9246a2af4412.jpg)
+
+3. rain gauge sensor:
+
+![rain_gauge](https://user-images.githubusercontent.com/61212989/205518946-891b7028-6393-49f3-a3b3-fa0978556f5c.jpg)
+
+4. capacitive rain sensor:
 
 ![kemo_rain_detector](https://user-images.githubusercontent.com/61212989/205518586-8bc7dead-d401-4ff2-a1a7-257b24a291ab.jpg)
 
-4. rain gauge sensor:
-
-![rain_gauge](https://user-images.githubusercontent.com/61212989/205518946-891b7028-6393-49f3-a3b3-fa0978556f5c.jpg)
 
 5. Temperature & pressure sensor:
 
