@@ -8,7 +8,7 @@
 
 **1. wind speed sensor**
 
-_This is a common spare for MISOL weather station and it is a simple reed which close itself once per rotation (see datasheet for detail)_
+_This is a common spare for MISOL weather station and it is a simple reed which close itself once per rotation (see datasheet [1](https://github.com/Nik71git/ESP32-weather-station/files/10190321/sensor.datasheet.pdf) for detail)_
 
 > ![anemometer](https://user-images.githubusercontent.com/61212989/205518234-8c06232e-ad31-40c9-84ec-7acd84d24777.jpg)
 
