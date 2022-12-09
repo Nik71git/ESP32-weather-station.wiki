@@ -26,5 +26,10 @@ ESP32:
 
 * [ESP-32 DevKit C Development Board Datasheet.pdf](https://github.com/Nik71git/ESP32-weather-station/files/10198185/ESP-32.DevKit.C.Development.Board.Datasheet.pdf)
 
+# Sensors Assembly Guide
+
+Guide for assembly all the hardware
+
+* [sensor assembly guide.pdf](https://github.com/Nik71git/ESP32-weather-station/files/10198231/sensor.assembly.guide.pdf)
 
 
