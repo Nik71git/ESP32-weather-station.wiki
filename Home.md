@@ -4,7 +4,7 @@
 
 ## **LIST OF ITEMS:**
 
-**SENSORS**
+### **SENSORS**
 
 **1. wind speed sensor:**
 
@@ -33,41 +33,45 @@ Sensor is 12Vdc powered and it has an internal heater to evaporate excess of wat
 
 **5. Temperature & pressure sensor:**
 
-_Simple temperature and pressure sensor, it works with I2C protocol, it is useful for monitoring air pressure and temperature inside the box where ESP32 is placed; here the [database](https://github.com/Nik71git/ESP32-weather-station/files/10197979/ms5611.datasheet.pdf)_
+_Simple temperature and pressure sensor, the MS5611, it works with I2C protocol, it is useful for monitoring air pressure and temperature inside the box where ESP32 is placed; here the [database](https://github.com/Nik71git/ESP32-weather-station/files/10197979/ms5611.datasheet.pdf)_
 
 > ![ms5611_temp_pressure](https://user-images.githubusercontent.com/61212989/205518993-0f802196-b9af-4bfe-8573-36303435599e.jpg)
 
-6. Temperature & humidity sensor:
+**6. Temperature & humidity sensor:**
 
 _The famous DHT22 sensor, very reliable, it needs a 10KOhm resistor between VCC and data pins and it has to be placed inside a [vent shield](https://user-images.githubusercontent.com/61212989/205519562-4f215cf9-05e0-4b4d-b2e4-c9f05c553b63.jpg) at aprox 2mt height possibly on a grass ground (not tarmac)_ , here the [datasheet](https://github.com/Nik71git/ESP32-weather-station/files/10190248/DHT22.datasheet.pdf)
 
 > ![dht_22](https://user-images.githubusercontent.com/61212989/205519342-bf9a58eb-6013-4623-bcef-9b04b61ac380.jpg)
 
-**CORE** 
+### **CORE** 
 
-1. A small display:
+**1. A small display:**
 
-![display_ssd_1306](https://user-images.githubusercontent.com/61212989/205519379-a26a22ca-ea8e-4ca8-ab1d-22784312d7dc.jpg)
+_Display is not necessary at all, just an exercise for learn to manage it, the choice is the SSD1306. Datasheet is [here](https://github.com/Nik71git/ESP32-weather-station/files/10190249/display.ssd1306.datasheet.pdf). I provide Futura font (which need to be downloaded and stored in fonts folder) and Roboto which Esphome obtain directly from Google via internet._  
 
-2. Obviously the ESP32:
+> ![display_ssd_1306](https://user-images.githubusercontent.com/61212989/205519379-a26a22ca-ea8e-4ca8-ab1d-22784312d7dc.jpg)
 
-![esp32](https://user-images.githubusercontent.com/61212989/205519451-60072542-af30-49ce-a35b-92c2aeea9792.jpg)
+**2. Obviously the ESP32:**
 
-**MOUNTING HARDWARE**
+_Not necessary to explain the choice, it's the most versatile choice for an affordable price. Here [tech spec](https://github.com/Nik71git/ESP32-weather-station/files/10198185/ESP-32.DevKit.C.Development.Board.Datasheet.pdf)_
 
-1. mounting for sensors:
+> ![esp32](https://user-images.githubusercontent.com/61212989/205519451-60072542-af30-49ce-a35b-92c2aeea9792.jpg)
 
-![mounting_arm](https://user-images.githubusercontent.com/61212989/205519506-0ddec41d-dbd0-4087-a291-4b231555c913.jpg)
+### **MOUNTING HARDWARE**
 
-![mounting_arm_2](https://user-images.githubusercontent.com/61212989/205519527-10b9e323-d966-4120-9de7-a971daba11c5.jpg)
+**1. mounting for sensors:**
 
-2. protection for DHT22 (mandatory for correct value readings):
+> ![mounting_arm](https://user-images.githubusercontent.com/61212989/205519506-0ddec41d-dbd0-4087-a291-4b231555c913.jpg)
+
+> ![mounting_arm_2](https://user-images.githubusercontent.com/61212989/205519527-10b9e323-d966-4120-9de7-a971daba11c5.jpg)
+
+**2. protection for DHT22 (mandatory for correct value readings):**
  
-![protezione sensore temperatura](https://user-images.githubusercontent.com/61212989/205519562-4f215cf9-05e0-4b4d-b2e4-c9f05c553b63.jpg)
+> ![protezione sensore temperatura](https://user-images.githubusercontent.com/61212989/205519562-4f215cf9-05e0-4b4d-b2e4-c9f05c553b63.jpg)
 
-3. assembly case:
+**3. assembly case:**
 
-![case](https://user-images.githubusercontent.com/61212989/205519573-416ea0f8-37fc-4601-9639-ded0453460c2.jpg)
+> ![case](https://user-images.githubusercontent.com/61212989/205519573-416ea0f8-37fc-4601-9639-ded0453460c2.jpg)
 
 **_soon the wiring schema_**
 
