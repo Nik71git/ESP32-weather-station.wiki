@@ -21,10 +21,13 @@ _This is a common spare for MISOL weather station and it is based on resistance 
 3. rain gauge sensor:
 
 _This is a common spare for MISOL weather station and it is based on a simple reed switch which close itself at a specific amount of rain water (see [datasheet_1](https://github.com/Nik71git/ESP32-weather-station/files/10190321/sensor.datasheet.pdf) and [datasheet_2](https://github.com/Nik71git/ESP32-weather-station/files/10190323/sensor.datasheet.2.pdf) for detail)_
+
 ![rain_gauge](https://user-images.githubusercontent.com/61212989/205518946-891b7028-6393-49f3-a3b3-fa0978556f5c.jpg)
 
 4. capacitive rain sensor:
 
+_This is a very expensive rain sensor because it's not resistive but capacitive, if your budget is limited you can buy the resistive one but it's less affordable in heavy weather condition since it suffers oxidation on the surface and it's not capable to recognize non conductive water (like distilled water), on the other hand capacitive sensor has to be mounted inclined at least 30° to eliminate any possible total coverage of the surface by water. 
+Sensor is 12Vdc powered and it has an internal heater to evaporate excess of water to be ready for new rain (otherwyse after rain it remain "on" because of drops on the surface). Very affordable sensor but quite expensive, made in Germany, quite rare nowadays, see [datasheet](https://github.com/Nik71git/ESP32-weather-station/files/10190328/m152k_datasheet.pdf) 
 
 ![kemo_rain_detector](https://user-images.githubusercontent.com/61212989/205518586-8bc7dead-d401-4ff2-a1a7-257b24a291ab.jpg)
 
