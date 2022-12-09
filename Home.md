@@ -59,6 +59,8 @@ _Not necessary to explain the choice, it's the most versatile choice for an affo
 
 ### **MOUNTING HARDWARE**
 
+* the complete assembly guide is [here](https://github.com/Nik71git/ESP32-weather-station/files/10198231/sensor.assembly.guide.pdf)
+
 **1. mounting for sensors:**
 
 > ![mounting_arm](https://user-images.githubusercontent.com/61212989/205519506-0ddec41d-dbd0-4087-a291-4b231555c913.jpg)
