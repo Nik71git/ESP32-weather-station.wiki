@@ -20,9 +20,11 @@ _This is a common spare for MISOL weather station and it is based on resistance 
 
 3. rain gauge sensor:
 
+_This is a common spare for MISOL weather station and it is based on a simple reed switch which close itself at a specific amount of rain water (see [datasheet_1](https://github.com/Nik71git/ESP32-weather-station/files/10190321/sensor.datasheet.pdf) and [datasheet_2](https://github.com/Nik71git/ESP32-weather-station/files/10190323/sensor.datasheet.2.pdf) for detail)_
 ![rain_gauge](https://user-images.githubusercontent.com/61212989/205518946-891b7028-6393-49f3-a3b3-fa0978556f5c.jpg)
 
 4. capacitive rain sensor:
+
 
 ![kemo_rain_detector](https://user-images.githubusercontent.com/61212989/205518586-8bc7dead-d401-4ff2-a1a7-257b24a291ab.jpg)
 
