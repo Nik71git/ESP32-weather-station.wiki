@@ -6,39 +6,42 @@
 
 **SENSORS**
 
-**1. wind speed sensor**
+**1. wind speed sensor:**
 
 _This is a common spare for MISOL weather station and it is a simple reed which close itself once per rotation (see [datasheet_1](https://github.com/Nik71git/ESP32-weather-station/files/10190321/sensor.datasheet.pdf) and [datasheet_2](https://github.com/Nik71git/ESP32-weather-station/files/10190323/sensor.datasheet.2.pdf) for detail)_
 
 > ![anemometer](https://user-images.githubusercontent.com/61212989/205518234-8c06232e-ad31-40c9-84ec-7acd84d24777.jpg)
 
-2. wind direction sensor:
+**2. wind direction sensor:**
 
 _This is a common spare for MISOL weather station and it is based on resistance value related to specific position (see [datasheet_1](https://github.com/Nik71git/ESP32-weather-station/files/10190321/sensor.datasheet.pdf) and [datasheet_2](https://github.com/Nik71git/ESP32-weather-station/files/10190323/sensor.datasheet.2.pdf) for detail)_
 
 > ![wind_direction](https://user-images.githubusercontent.com/61212989/205518347-7f9c7015-b36d-4186-91ff-9246a2af4412.jpg)
 
-3. rain gauge sensor:
+**3. rain gauge sensor:**
 
 _This is a common spare for MISOL weather station and it is based on a simple reed switch which close itself at a specific amount of rain water (see [datasheet_1](https://github.com/Nik71git/ESP32-weather-station/files/10190321/sensor.datasheet.pdf) and [datasheet_2](https://github.com/Nik71git/ESP32-weather-station/files/10190323/sensor.datasheet.2.pdf) for detail)_
 
-![rain_gauge](https://user-images.githubusercontent.com/61212989/205518946-891b7028-6393-49f3-a3b3-fa0978556f5c.jpg)
+> ![rain_gauge](https://user-images.githubusercontent.com/61212989/205518946-891b7028-6393-49f3-a3b3-fa0978556f5c.jpg)
 
-4. capacitive rain sensor:
+**4. capacitive rain sensor:**
 
 _This is a very expensive rain sensor because it's not resistive but capacitive, if your budget is limited you can buy the resistive one but it's less affordable in heavy weather condition since it suffers oxidation on the surface and it's not capable to recognize non conductive water (like distilled water), on the other hand capacitive sensor has to be mounted inclined at least 30° to eliminate any possible total coverage of the surface by water. 
-Sensor is 12Vdc powered and it has an internal heater to evaporate excess of water to be ready for new rain (otherwyse after rain it remain "on" because of drops on the surface). Very affordable sensor but quite expensive, made in Germany, quite rare nowadays, see [datasheet](https://github.com/Nik71git/ESP32-weather-station/files/10190328/m152k_datasheet.pdf) 
+Sensor is 12Vdc powered and it has an internal heater to evaporate excess of water to be ready for new rain (otherwyse after rain it remain "on" because of drops on the surface). Very affordable sensor but quite expensive, made in Germany, quite rare nowadays, see [datasheet](https://github.com/Nik71git/ESP32-weather-station/files/10190328/m152k_datasheet.pdf)_ 
 
-![kemo_rain_detector](https://user-images.githubusercontent.com/61212989/205518586-8bc7dead-d401-4ff2-a1a7-257b24a291ab.jpg)
+> ![kemo_rain_detector](https://user-images.githubusercontent.com/61212989/205518586-8bc7dead-d401-4ff2-a1a7-257b24a291ab.jpg)
 
+**5. Temperature & pressure sensor:**
 
-5. Temperature & pressure sensor:
+_Simple temperature and pressure sensor, it works with I2C protocol, it is useful for monitoring air pressure and temperature inside the box where ESP32 is placed; here the [database](https://github.com/Nik71git/ESP32-weather-station/files/10197979/ms5611.datasheet.pdf)_
 
-![ms5611_temp_pressure](https://user-images.githubusercontent.com/61212989/205518993-0f802196-b9af-4bfe-8573-36303435599e.jpg)
+> ![ms5611_temp_pressure](https://user-images.githubusercontent.com/61212989/205518993-0f802196-b9af-4bfe-8573-36303435599e.jpg)
 
 6. Temperature & humidity sensor:
 
-![dht_22](https://user-images.githubusercontent.com/61212989/205519342-bf9a58eb-6013-4623-bcef-9b04b61ac380.jpg)
+_The famous DHT22 sensor, very reliable, it needs a 10KOhm resistor between VCC and data pins and it has to be placed inside a [vent shield](https://user-images.githubusercontent.com/61212989/205519562-4f215cf9-05e0-4b4d-b2e4-c9f05c553b63.jpg) at aprox 2mt height possibly on a grass ground (not tarmac)_ , here the [datasheet](https://github.com/Nik71git/ESP32-weather-station/files/10190248/DHT22.datasheet.pdf)
+
+> ![dht_22](https://user-images.githubusercontent.com/61212989/205519342-bf9a58eb-6013-4623-bcef-9b04b61ac380.jpg)
 
 **CORE** 
 
