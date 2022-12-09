@@ -4,7 +4,7 @@
 
 ## **LIST OF ITEMS:**
 
-### **SENSORS**
+### SENSORS:
 
 **1. wind speed sensor:**
 
@@ -43,7 +43,7 @@ _The famous DHT22 sensor, very reliable, it needs a 10KOhm resistor between VCC 
 
 > ![dht_22](https://user-images.githubusercontent.com/61212989/205519342-bf9a58eb-6013-4623-bcef-9b04b61ac380.jpg)
 
-### **CORE** 
+### CORE: 
 
 **1. A small display:**
 
@@ -57,7 +57,7 @@ _Not necessary to explain the choice, it's the most versatile choice for an affo
 
 > ![esp32](https://user-images.githubusercontent.com/61212989/205519451-60072542-af30-49ce-a35b-92c2aeea9792.jpg)
 
-### **MOUNTING HARDWARE**
+### MOUNTING HARDWARE:
 
 * the complete assembly guide is [here](https://github.com/Nik71git/ESP32-weather-station/files/10198231/sensor.assembly.guide.pdf)
 
@@ -75,7 +75,11 @@ _Not necessary to explain the choice, it's the most versatile choice for an affo
 
 > ![case](https://user-images.githubusercontent.com/61212989/205519573-416ea0f8-37fc-4601-9639-ded0453460c2.jpg)
 
-**_soon the wiring schema_**
+### WIRINGS:
+
+**follow the color for correct wirings and note the presence of the two 10KOhm resistors; Rain Sensor has a separate 12VDC power supply**
+
+> ![schema](https://user-images.githubusercontent.com/61212989/206810130-b3e16a60-336d-45f4-94cc-58652903698e.jpg)
 
 
 
