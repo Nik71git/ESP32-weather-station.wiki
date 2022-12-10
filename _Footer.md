@@ -1,1 +1,1 @@
-_thanks to all the inspirational project I've found over the web, impossible to name everyone but any of them are a precious contributor_
+_thanks to all the inspirational project I've found over the web, impossible to name everyone but any of them was a precious contributor_
